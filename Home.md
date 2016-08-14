@@ -16,6 +16,8 @@ one Facebook BOT, so if company has multiple Facebook BOTs they cannot find same
 recipient ID in Salesforce.
 
 Steps of configuration on Facebook Messenger platform:
+
 1. Create Facebook App and Page
-    a. Navigate to developer.facebook.com/apps
+
+    a. Navigate to developer.facebook.com/apps<br>
     b. Add a New App
