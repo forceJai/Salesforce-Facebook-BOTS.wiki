@@ -29,5 +29,5 @@ Steps of configuration on Facebook Messenger platform:
 
 2.Configure WebHook
 
-    a.Under Messenger Settings click “Setup Webhook”<br>
+    a.Under Messenger Settings click “Setup Webhook” <br>
 ![Create New App](imagegit/3.png)<br>
