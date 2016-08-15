@@ -21,4 +21,4 @@ Steps of configuration on Facebook Messenger platform:
 
     a. Navigate to developer.facebook.com/apps<br>
     b. Add a New App<br>
-![Create New App](https://www.facebook.com/photo.php?fbid=10209457901715181)
+![Create New App](imagegit/1.png)
