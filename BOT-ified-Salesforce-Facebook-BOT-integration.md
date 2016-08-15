@@ -40,7 +40,7 @@ Steps of configuration on Facebook Messenger platform:
 
          ii. Under Verify token provide the value mentioned in the NodeJS app. 
 
-![Create New App](imagegit/4.png) <br>
+![Create New App](imagegit/4.jpg) <br>
 
 **3.Get the Page Access Token**
 
