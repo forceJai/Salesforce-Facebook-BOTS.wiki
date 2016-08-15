@@ -22,3 +22,12 @@ Steps of configuration on Facebook Messenger platform:
     a. Navigate to developer.facebook.com/apps<br>
     b. Add a New App<br>
 ![Create New App](imagegit/1.png)
+<br>
+    c. Create Facebook Page for BOT <br>
+    d. Navigate to App dashboard and add product “Messenger” <br>
+![Create New App](imagegit/2.png)<br>
+
+2.Configure WebHook
+
+    a.Under Messenger Settings click “Setup Webhook”<br>
+![Create New App](imagegit/3.png)<br>
