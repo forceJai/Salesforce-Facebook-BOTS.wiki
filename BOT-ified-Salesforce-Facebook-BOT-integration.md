@@ -19,26 +19,26 @@ Steps of configuration on Facebook Messenger platform:
 
 **1. Create Facebook App and Page**
 
-    a. Navigate to developer.facebook.com/apps<br>
-    b. Add a New App<br>
+    a. Navigate to developer.facebook.com/apps
+    b. Add a New App
 ![Create New App](imagegit/1.png)
 <br>
-    c. Create Facebook Page for BOT <br>
-    d. Navigate to App dashboard and add product “Messenger” <br>
+    c. Create Facebook Page for BOT
+    d. Navigate to App dashboard and add product “Messenger” 
 ![Create New App](imagegit/2.png)<br>
 
 **2. Configure WebHook**
 
-    a. Under Messenger Settings click “Setup Webhook” <br>
+    a. Under Messenger Settings click “Setup Webhook” 
 ![Create New App](imagegit/3.png) <br>
 
     b.	Provide following  details <br>
 
-          i. Callback URL – This URL is going to be our Heroku app URL. It’s going to look like <br>               https://xyx.herokuapp.com/facebook where xyx is your heroku app name. <br>
-          You can create Heroku app using the GIT repository developed with this white paper.<br>
-          https://github.com/forceJai/Salesforce-Facebook-BOTS/tree/master/FBBotsSFDC <br>
+          i. Callback URL – This URL is going to be our Heroku app URL. It’s going to look like                https://xyx.herokuapp.com/facebook where xyx is your heroku app name. 
+          You can create Heroku app using the GIT repository developed with this white paper.
+          https://github.com/forceJai/Salesforce-Facebook-BOTS/tree/master/FBBotsSFDC 
 
-         ii. Under Verify token provide the value mentioned in the NodeJS app. <br>
+         ii. Under Verify token provide the value mentioned in the NodeJS app. 
 
 ![Create New App](imagegit/b.png) <br>
 ![Create New App](imagegit/4.png) <br>
@@ -54,16 +54,16 @@ You can also refer facebook documentation for details [here](https://developers.
 
 ##Creating Salesforce Connected App
 
-**1. In Setup, Create -> Apps -> Connected Apps <br>**
-**2. In the Connected Apps section, click New, and define the Connected App as follows: <br>**
+**1. In Setup, Create -> Apps -> Connected Apps **
+**2. In the Connected Apps section, click New, and define the Connected App as follows:**
 
-      a. Connected App Name: REST_API <br>
-      b. API Name: REST_API <br>
-      c. Contact Email: enter your email address <br>
-      d. Enabled OAuth Settings: Checked <br>
-      e. Callback URL: http://localhost:8200/oauthcallback.html (You'll change this later) <br>
-      f. Selected OAuth Scopes: Full Access (full) <br>
-      g. Click Save <br>
+      a. Connected App Name: REST_API 
+      b. API Name: REST_API 
+      c. Contact Email: enter your email address 
+      d. Enabled OAuth Settings: Checked 
+      e. Callback URL: http://localhost:8200/oauthcallback.html (You'll change this later) 
+      f. Selected OAuth Scopes: Full Access (full) 
+      g. Click Save
 
 ![Create New App](imagegit/6.png) <br>
 
@@ -71,14 +71,14 @@ You can also refer facebook documentation for details [here](https://developers.
 
 **1. Node application has following dependencies**
 
-      a. Express <br>
-      b. body-parser <br> 
-      c. nforce <br>
-      d. request <br>
-      e. cookie-parser <br>
-      f. cookie-session <br>
-      g. express-session <br>
-      h. promise <br>
+      a. Express 
+      b. body-parser  
+      c. nforce 
+      d. request 
+      e. cookie-parser 
+      f. cookie-session 
+      g. express-session 
+      h. promise 
 ![Create New App](imagegit/7.png) <br>
 
 **2. Create Nodejs project in eclipse **
@@ -87,7 +87,7 @@ You can also refer facebook documentation for details [here](https://developers.
 
 **3. BOT application has 4 Javascript file **
 
-      a. Bot.js – Acting as Express server. <br>
+      a. Bot.js – Acting as Express server. 
 ![Create New App](imagegit/9.png) <br>
 
       b. FB_webhook.js – It performs following function 
@@ -98,8 +98,8 @@ You can also refer facebook documentation for details [here](https://developers.
 ![Create New App](imagegit/10.png) <br>
 
       c. SF_API.js 
-              i. Use nforce to integrate with salesforce <br>
-             ii. Provide Salesforce information to BOT engine <br>
+              i. Use nforce to integrate with salesforce 
+             ii. Provide Salesforce information to BOT engine 
       d. SetTemplate.js
               i. Format the Salesforce data into Facebook required format
 
@@ -113,10 +113,10 @@ You can also refer facebook documentation for details [here](https://developers.
 
       a. Navigate to Settings and config variables, create following variables <br>
 
-              i. FB_TOKEN – Facebook Page Token from settings <br>
-             ii. SF_CONSUMER_KEY- Salesforce Consumer Key of Connected App <br>
-            iii. SF_CONSUMER_SECRET-Consumer Secret of your Salesforce Connected App <br>
-             iv. SF_PASSWORD- Salesforce password <br>
-              v. SF_USER- Salesforce username <br>
+              i. FB_TOKEN – Facebook Page Token from settings 
+             ii. SF_CONSUMER_KEY- Salesforce Consumer Key of Connected App 
+            iii. SF_CONSUMER_SECRET-Consumer Secret of your Salesforce Connected App 
+             iv. SF_PASSWORD- Salesforce password 
+              v. SF_USER- Salesforce username 
 
 ![Create New App](imagegit/13.png) <br>
