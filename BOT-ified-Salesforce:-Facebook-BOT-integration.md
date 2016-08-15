@@ -21,4 +21,4 @@ Steps of configuration on Facebook Messenger platform:
 
     a. Navigate to developer.facebook.com/apps<br>
     b. Add a New App<br>
-![Create New App](https://github.com/forceJai/Salesforce-Facebook-BOTS/tree/master/FBBotsSFDC/imagegit/1.png)
+![Create New App](/imagegit/1.png)
