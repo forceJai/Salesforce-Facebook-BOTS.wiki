@@ -41,6 +41,7 @@ Steps of configuration on Facebook Messenger platform:
          ii. Under Verify token provide the value mentioned in the NodeJS app. 
 
 ![Create New App](imagegit/b.png) <br>
+
 ![Create New App](imagegit/4.png) <br>
 
 **3.Get the Page Access Token**
@@ -54,7 +55,7 @@ You can also refer facebook documentation for details [here](https://developers.
 
 ##Creating Salesforce Connected App
 
-**1. In Setup, Create -> Apps -> Connected Apps **
+**1. In Setup, Create -> Apps -> Connected Apps ** <br>
 **2. In the Connected Apps section, click New, and define the Connected App as follows:**
 
       a. Connected App Name: REST_API 
@@ -68,6 +69,9 @@ You can also refer facebook documentation for details [here](https://developers.
 ![Create New App](imagegit/6.png) <br>
 
 ##Develop Nodejs BOT engine and deploy it in Heroku
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+
+If this button is not working please use Heroku deploy button from Readme file in repository.
 
 **1. Node application has following dependencies**
 
@@ -81,11 +85,11 @@ You can also refer facebook documentation for details [here](https://developers.
       h. promise 
 ![Create New App](imagegit/7.png) <br>
 
-**2. Create Nodejs project in eclipse **
+**2. Create Nodejs project in eclipse**
 
 ![Create New App](imagegit/8.png) <br>
 
-**3. BOT application has 4 Javascript file **
+**3. BOT application has 4 Javascript file**
 
       a. Bot.js – Acting as Express server. 
 ![Create New App](imagegit/9.png) <br>
